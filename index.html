@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astra Oyunlar</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #181b24;
+      --surface-hover: #202430;
+      --border: #2a2f3d;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.12);
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #171b26 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding: 2.5rem 1.25rem 3rem;
+      line-height: 1.5;
+    }
+    main {
+      width: 100%;
+      max-width: 880px;
+      margin: 0 auto;
+      flex: 1;
+    }
+    header {
+      margin-bottom: 2.25rem;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(245, 158, 11, 0.28);
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.9rem;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 58ch;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-decoration: none;
+      color: inherit;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.35rem;
+      transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+    }
+    .card:hover,
+    .card:focus-visible {
+      transform: translateY(-3px);
+      background: var(--surface-hover);
+      border-color: rgba(245, 158, 11, 0.55);
+      outline: none;
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.85rem;
+    }
+    .icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      flex-shrink: 0;
+    }
+    .tag {
+      font-size: 0.75rem;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .card h2 {
+      font-size: 1.15rem;
+      font-weight: 650;
+      margin-bottom: 0.45rem;
+    }
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+    .play {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    footer {
+      width: 100%;
+      max-width: 880px;
+      margin: 2.5rem auto 0;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Tarayıcıda Oynanabilir</span>
+      <h1>Astra Oyunlar</h1>
+      <p>Tek HTML dosyası olarak hazırlanmış, kurulum gerektirmeyen 3 boyutlu mini oyun koleksiyonu.</p>
+    </header>
+
+    <section class="grid" aria-label="Oyun listesi">
+      <a class="card" href="./bagdat-caddesi/">
+        <div>
+          <div class="card-top">
+            <span class="icon" aria-hidden="true">🚗</span>
+            <span class="tag">3D Sürüş</span>
+          </div>
+          <h2>Cadde 34 • Bağdat Caddesi</h2>
+          <p>Bağdat Caddesi atmosferinde engellerden sıyrılarak en yüksek skoru topla.</p>
+        </div>
+        <span class="play">Oyna →</span>
+      </a>
+
+      <a class="card" href="./bir-kup-seker/">
+        <div>
+          <div class="card-top">
+            <span class="icon" aria-hidden="true">🫖</span>
+            <span class="tag">3D Bulmaca</span>
+          </div>
+          <h2>Bir Küp Şeker</h2>
+          <p>Beş bölümlük dokunmatik domino ve çay fiziği bulmacasında küp şekeri bardağa ulaştır.</p>
+        </div>
+        <span class="play">Oyna →</span>
+      </a>
+
+      <a class="card" href="./simit-pesinde/">
+        <div>
+          <div class="card-top">
+            <span class="icon" aria-hidden="true">🥯</span>
+            <span class="tag">3D Uçuş</span>
+          </div>
+          <h2>Simit Peşinde · Haliç</h2>
+          <p>Haliç semalarında martı olarak süzül, engellerden kaç ve simitleri kap.</p>
+        </div>
+        <span class="play">Oyna →</span>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    Tüm oyunlar doğrudan tarayıcı içinde çalışır; herhangi bir veri toplamaz.
+  </footer>
+</body>
+</html>
